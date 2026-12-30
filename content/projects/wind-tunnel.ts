@@ -4,9 +4,9 @@ export const windTunnelProject: Project = {
   slug: "wind-tunnel",
   title: "Subsonic Open-Return Benchtop Wind Tunnel",
   shortDescription:
-    "Hand-built wooden benchtop wind tunnel with a 12×12 in straw honeycomb inlet, 6.25:1 straight-walled contraction into a 4.8×4.8 in clear-windowed test section, variable-speed 120 mm AC axial fan, and under-deck Arduino pressure-transducer drag testing across a golf ball, Hot Wheels car, and 3×4×1 in speaker.",
+    "Hand-built wooden benchtop wind tunnel with a 12×12 in straw honeycomb inlet, 6.25:1 straight-walled contraction into a 4.8×4.8 in clear-windowed test section, variable-speed 120 mm AC axial fan, and under-deck 10 kg load cell + HX711 Arduino drag testing across a golf ball, Hot Wheels car, and 3×4×1 in speaker.",
   fullOverview:
-    "Designed and built to turn aerodynamic intuition into direct experimental measurements, this open-return benchtop subsonic wind tunnel compares how real everyday shapes behave in steady low-speed airflow at 2.50 m/s. A 12 × 12 in drinking-straw honeycomb inlet conditions incoming room air before a 6.25:1 converging contraction accelerates it into a raised 4.8 × 4.8 in plywood test section with a clear viewing window, driven by a downstream, variable-speed 120 mm AC axial fan. The pressure transducer is specifically and strategically positioned underneath the wind tunnel—out of the airstream—so it cannot be pushed back by any force other than the wind resistance felt by the test object. Logged at 10 Hz through an Arduino, the readings compare measured drag across three objects of widely different shape and blockage: a golf ball, a 1:64 scale Hot Wheels car, and a 3 × 4 × 1 in speaker.",
+    "Designed and built to turn aerodynamic intuition into direct experimental measurements, this open-return benchtop subsonic wind tunnel compares how real everyday shapes behave in steady low-speed airflow at 2.50 m/s. A 12 × 12 in drinking-straw honeycomb inlet conditions incoming room air before a 6.25:1 converging contraction accelerates it into a raised 4.8 × 4.8 in plywood test section with a clear viewing window, driven by a downstream, variable-speed 120 mm AC axial fan. A 10 kg strain-gauge load cell paired with an HX711 24-bit ADC is specifically and strategically positioned underneath the wind tunnel—out of the airstream—so it cannot be pushed back by any force other than the wind resistance felt by the test object. Logged at 10 Hz through an Arduino, the readings compare measured drag across three objects of widely different shape and blockage: a golf ball, a 1:64 scale Hot Wheels car, and a 3 × 4 × 1 in speaker.",
   status: "testing",
   role: "Solo Designer & Builder",
   timeline: "December 2026",
@@ -15,6 +15,7 @@ export const windTunnelProject: Project = {
     "Wind Tunnel",
     "Drag Testing",
     "Arduino",
+    "HX711 Load Cell",
     "Fluid Dynamics",
     "Subsonic Flow",
     "Wood Fabrication",
@@ -24,7 +25,8 @@ export const windTunnelProject: Project = {
     "Straw Honeycomb Flow Straightener",
     "6.25:1 Area Contraction",
     "120mm AC Axial Fan (Variable Speed)",
-    "Under-Deck Pressure Transducer + Arduino",
+    "ShangHJ 10 kg Load Cell + HX711 ADC",
+    "Arduino Microcontroller",
   ],
   skills: ["AERODYNAMICS", "FLUID DYNAMICS", "EXPERIMENT DESIGN", "DATA ANALYSIS"],
   featured: true,
@@ -51,7 +53,7 @@ export const windTunnelProject: Project = {
     {
       id: "build-description",
       heading: "01 // BUILD DESCRIPTION & CHRONOLOGICAL GALLERY",
-      body: "The tunnel uses an open-return, pull-through layout so the fan sits downstream of the test zone rather than pushing blade swirl directly onto the test objects. Incoming ambient air enters through a 12 × 12 in (144.0 in²) drinking-straw honeycomb framed in plywood with metal L-brackets and perimeter sealant, passes through a straight-walled cardboard contraction sealed with blue painter's tape (an exact 6.25:1 area contraction), and flows into a raised 4.8 × 4.8 in (23.04 in²) plywood test section with a clear side viewing window. At the aft exit sits a 120 mm (~4.72 in) AC axial muffin fan with an inline variable speed controller.\n\nCrucially, the test section sits elevated on wooden support legs to create clearance underneath the tunnel floor, where the pressure transducer is strategically housed out of the direct airflow so only the aerodynamic drag force transmitted from the test object acts on it.",
+      body: "The tunnel uses an open-return, pull-through layout so the fan sits downstream of the test zone rather than pushing blade swirl directly onto the test objects. Incoming ambient air enters through a 12 × 12 in (144.0 in²) drinking-straw honeycomb framed in plywood with metal L-brackets and perimeter sealant, passes through a straight-walled cardboard contraction sealed with blue painter's tape (an exact 6.25:1 area contraction), and flows into a raised 4.8 × 4.8 in (23.04 in²) plywood test section with a clear side viewing window. At the aft exit sits a 120 mm (~4.72 in) AC axial muffin fan with an inline variable speed controller.\n\nCrucially, the test section sits elevated on wooden support legs to create clearance underneath the tunnel floor, where the 10 kg strain-gauge load cell and HX711 module are strategically housed out of the direct airflow so only the aerodynamic drag force transmitted from the test object acts on the sensor.",
       callouts: [
         {
           title: "Contraction Ratio",
@@ -66,10 +68,10 @@ export const windTunnelProject: Project = {
             "Variable-speed 110–220V axial muffin fan mounted downstream to keep blade swirl out of the working section.",
         },
         {
-          title: "Strategic Transducer Mount",
-          badge: "UNDER-DECK",
+          title: "Strategic Sensor Mount",
+          badge: "10 KG LOAD CELL",
           description:
-            "Mounted beneath the raised test section to isolate it from direct airflow—only the object's wind resistance acts on it.",
+            "ShangHJ 10 kg load cell + HX711 mounted beneath the raised test section—isolated so only the object's wind resistance acts on it.",
         },
       ],
       table: {
@@ -80,8 +82,8 @@ export const windTunnelProject: Project = {
           ["Contraction Section", "Straight-walled, 6.25:1 area ratio", "Cardboard sealed with blue painter's tape (~15 in run)"],
           ["Test Section", "4.8 in × 4.8 in (23.04 in² / 0.0149 m²)", "Raised plywood duct with clear side viewing panel; Dh = 4.8 in"],
           ["Fan Drive", "120 mm AC axial muffin fan", "110V/120V/220V wall plug, variable speed controller"],
-          ["Pressure Transducer", "[MODEL TBD]", "Strategically placed underneath the wind tunnel, read by Arduino"],
-          ["Probe Type & Location", "[e.g., Pitot-static tube, position TBD]", "Awaiting confirmation"],
+          ["Force Sensor", "ShangHJ 10 kg Load Cell + HX711 ADC", "24-bit ADC, strategically placed underneath the wind tunnel"],
+          ["Velocity Measurement", "[PROBE / METHOD TBD]", "Reported test airspeed: 2.50 m/s"],
         ],
         caption:
           "Tunnel geometry, materials, and instrumentation summary. Bracketed fields are placeholders awaiting exact hardware details.",
@@ -137,41 +139,41 @@ export const windTunnelProject: Project = {
     {
       id: "test-method",
       heading: "02 // TEST METHOD & INSTRUMENTATION",
-      body: "Each test object was placed inside the 4.8 × 4.8 in test section upstream of the 120 mm axial fan and evaluated at a reported air velocity of 2.50 m/s, with readings sampled at 10 Hz through the Arduino pressure-transducer setup. Five readings were recorded per object and averaged for comparison.\n\nTransducer Placement Strategy: The pressure transducer is specifically and strategically positioned directly underneath the wind tunnel rather than inside the airstream. Isolating the sensor beneath the raised test chamber prevents incoming wind or stray tunnel drafts from pushing back on the transducer itself, ensuring the only force acting on it is the wind resistance felt by the test object.\n\nTest Objects:\n• Golf Ball — low-frontal-area spherical reference object\n• Hot Wheels Car — 1:64 scale streamlined die-cast car\n• Speaker — 3 × 4 × 1 in rectangular box oriented with its 3 × 4 in face perpendicular to the flow",
+      body: "Each test object was placed inside the 4.8 × 4.8 in test section upstream of the 120 mm axial fan and evaluated at a reported air velocity of 2.50 m/s. Drag force was measured directly using a ShangHJ 10 kg strain-gauge load cell coupled to an HX711 24-bit ADC module read by an Arduino at 10 Hz (matching the HX711's default 10 Hz output rate). Five readings were recorded per object and averaged for comparison.\n\nSensor Placement Strategy: The load cell is specifically and strategically positioned directly underneath the wind tunnel rather than inside the airstream. Isolating the sensor beneath the raised test chamber prevents incoming wind or stray tunnel drafts from pushing back on the load cell itself, ensuring the only force acting on it is the wind resistance felt by the test object.\n\nTest Objects:\n• Golf Ball — low-frontal-area spherical reference object\n• Hot Wheels Car — 1:64 scale streamlined die-cast car\n• Speaker — 3 × 4 × 1 in rectangular box oriented with its 3 × 4 in face perpendicular to the flow",
       table: {
         headers: ["Method Parameter", "Value / Status"],
         rows: [
-          ["Pressure Transducer Model", "[MODEL TBD]"],
-          ["Transducer Placement", "Underneath wind tunnel (isolated from direct airflow)"],
-          ["Probe Type & Location", "[e.g., Pitot-static tube, axial/radial position TBD]"],
+          ["Force Sensor & ADC", "ShangHJ 10 kg strain-gauge load cell + HX711 (24-bit)"],
+          ["Sensor Placement", "Underneath wind tunnel (isolated from direct airflow)"],
+          ["Velocity Probe / Location", "[e.g., anemometer / Pitot-static tube, position TBD]"],
           ["Air Velocity", "2.50 m/s (reported test setpoint)"],
-          ["Sampling Rate", "10 Hz"],
+          ["Sampling Rate", "10 Hz (HX711 default output rate)"],
           ["Readings Logged per Object", "5 readings"],
-          ["Zeroing / Tare Procedure", "[ZEROING PROCEDURE TBD]"],
+          ["Zeroing / Tare Procedure", "[ZEROING / CALIBRATION FACTOR TBD]"],
           ["Fan Controller Setting", "[FAN SETTING TBD]"],
           ["Total Sampling Duration", "[DURATION TBD — 5 contiguous samples at 10 Hz = 0.5 s]"],
           ["Number of Trials / Repeats", "[NUMBER OF TRIALS TBD — 1 set of 5 readings provided]"],
         ],
         caption:
-          "Experimental protocol summary. Placeholder entries will be updated once hardware and procedural details are supplied.",
+          "Experimental protocol summary. Placeholder entries will be updated once remaining procedural details are supplied.",
       },
       media: [
         {
           type: "image",
           src: null,
-          alt: "Pressure transducer mounted strategically underneath the wind tunnel test section",
+          alt: "ShangHJ 10 kg load cell and HX711 ADC mounted strategically underneath the wind tunnel test section",
           aspectRatio: "16/9",
           objectFit: "contain",
-          placeholderLabel: "AWAITING PHOTO: PRESSURE TRANSDUCER (UNDER-DECK)",
+          placeholderLabel: "AWAITING PHOTO: 10 KG LOAD CELL & HX711 (UNDER-DECK)",
           caption:
-            "Photo slot for the pressure transducer mounted underneath the wind tunnel—isolated from direct airflow so only the object's wind resistance pushes against it.",
+            "Photo slot for the ShangHJ 10 kg load cell + HX711 module mounted underneath the wind tunnel—isolated from direct airflow so only the object's wind resistance pushes against it.",
         },
       ],
     },
     {
       id: "measured-results",
       heading: "03 // MEASURED DRAG RESULTS & OBJECT COMPARISON",
-      body: "All values below come directly from the raw Arduino output logs at 2.50 m/s and 10 Hz (no smoothing, filtering, or invented points). The summary table reports both the unrounded exact mean of the 5 readings and the system-printed average, alongside the sample standard deviation (s, n − 1 denominator) and coefficient of variation (CV = s / mean).\n\nScroll below the chart to view each object photographed inside the blue-lit wind tunnel directly next to its individual readings.",
+      body: "All values below come directly from the raw Arduino + HX711 output logs at 2.50 m/s and 10 Hz (no smoothing, filtering, or invented points). The summary table reports both the unrounded exact mean of the 5 readings and the system-printed average, alongside the sample standard deviation (s, n − 1 denominator) and coefficient of variation (CV = s / mean).\n\nScroll below the chart to view each object photographed inside the blue-lit wind tunnel directly next to its individual readings.",
       table: {
         headers: [
           "Test Object",
@@ -278,7 +280,7 @@ export const windTunnelProject: Project = {
             { label: "Sample SD (s)", value: "0.00013 N" },
             { label: "Range / CV", value: "0.0003 N / 4.87%" },
           ],
-          note: "Smallest signal (~0.27 gf). Assuming a standard 1.68 in diameter, solid blockage is ~9.6%—right near typical 10% upper wind tunnel guidelines.",
+          note: "Smallest signal (~0.27 gf, just 0.0027% of the 10 kg load cell's 98.07 N range). Assuming a 1.68 in diameter, solid blockage is ~9.6%—near typical 10% wind tunnel guidelines.",
         },
         {
           id: "hot-wheels-car",
@@ -300,7 +302,7 @@ export const windTunnelProject: Project = {
             { label: "Sample SD (s)", value: "0.00019 N" },
             { label: "Range / CV", value: "0.0005 N / 2.84%" },
           ],
-          note: "2.53× higher drag than the golf ball. Exact frontal area is pending measurement, so blockage ratio and Cd cannot yet be isolated from raw force.",
+          note: "2.53× higher drag than the golf ball (~0.69 gf, 0.0069% of full scale). Exact frontal area is pending measurement, so blockage ratio and Cd cannot yet be isolated from raw force.",
         },
         {
           id: "speaker",
@@ -323,14 +325,14 @@ export const windTunnelProject: Project = {
             { label: "Sample SD (s)", value: "0.00051 N" },
             { label: "Range / CV", value: "0.0013 N / 1.54%" },
           ],
-          note: "12.46× the golf ball and 4.93× the Hot Wheels car. Occupying 12.0 in² of the 23.04 in² duct (52.1%), this reading is heavily affected by wall blockage and cannot be treated as free-stream drag.",
+          note: "12.46× the golf ball and 4.93× the Hot Wheels car (~3.41 gf, 0.034% of full scale). Occupying 12.0 in² of the 23.04 in² duct (52.1%), this reading is heavily distorted by wall blockage.",
         },
       ],
     },
     {
       id: "discussion",
       heading: "04 // DISCUSSION: READINGS, BLOCKAGE & ERROR SOURCES",
-      body: "1. What the Readings Show\nThe measured drag increases cleanly across the three geometries: the golf ball averages 0.00268 N (reported 0.0027 N), the Hot Wheels car averages 0.00678 N (2.53× higher than the golf ball), and the 3 × 4 in speaker face averages 0.03340 N (12.46× the golf ball, 4.93× the Hot Wheels car). Because total drag scales as Fd = ½ ρ V² Cd A, raw force combines both aerodynamic efficiency (Cd) and frontal area (A)—so a lower-Cd silhouette can still generate more total drag than a smaller sphere if its exposed area or floor interference is larger.\n\nNotice also the spread behavior: absolute standard deviation rises with force (0.00013 → 0.00019 → 0.00051 N), consistent with larger unsteady wake fluctuations behind blunter bodies, while relative spread (CV) falls sharply (4.87% → 2.84% → 1.54%) because fixed low-end measurement noise makes up a larger share of the tiny golf ball signal.\n\n2. Solid Blockage Effects (Especially the Speaker)\nStandard low-speed wind tunnel practice aims to keep solid blockage (A_object / A_test) below 5–10% so tunnel walls do not squeeze the streamlines around the model. Inside a 4.8 × 4.8 in duct (23.04 in²), the speaker's 3 × 4 in face presents 12.0 in² to the flow—52.1% blockage. That leaves only 11.04 in² of bypass gap around the box (just 0.40 in per side on the 4 in dimension and 0.90 in per side on the 3 in dimension if centered). By continuity, if volumetric flow stayed constant, air squeezing past the speaker would accelerate from 2.50 m/s to ~5.22 m/s (a 2.09× jump). In practice, a small 120 mm axial fan also loses flow rate as backpressure climbs, so both the local velocity profile and upstream pressure field are heavily distorted. As a result, the speaker's 0.0334 N reading reflects a choked, wall-constrained duct flow rather than an open-air drag value. For reference, assuming a standard 1.68 in diameter USGA golf ball gives ~2.22 in² frontal area (~9.6% blockage)—already at the upper edge of typical 10% guidelines.\n\n3. Sensor Resolution, Placement & Other Error Sources\n• Under-deck transducer isolation: Mounting the transducer directly underneath the wind tunnel intentionally shields it from direct wind pressure and stray drafts so it cannot be pushed back by anything other than the drag force felt by the object. Even with that mechanical isolation, calibration, linkage friction, and zero-offset drift remain key variables.\n• Low-force resolution & quantization: Output readings are reported to 0.0001 N (~0.01 grams-force). The golf ball mean is only ~0.0027 N (~0.27 gf) with a total spread of 0.0003 N—just 3 least-significant digits—meaning sensor noise floor and ADC quantization represent a significant fraction of the signal.\n• Small sample window: Five samples logged at 10 Hz represent only 0.5 s if contiguous (exact trial duration pending), which is short compared to low-frequency wake shedding and room-draft fluctuations.\n• Proximity to fan & floor boundary layer: As seen in the test-section photos, objects sit on the wooden tunnel floor close to the aft 120 mm fan intake, immersing low profiles like the Hot Wheels car in the floor boundary layer and potentially introducing fan suction non-uniformity.\n• Build seams & vibration: Hand-built plywood joints, straw-inlet imperfections, taped cardboard contraction seams, and structural fan vibration can all add minor bias or noise.",
+      body: "1. What the Readings Show\nThe measured drag increases cleanly across the three geometries: the golf ball averages 0.00268 N (reported 0.0027 N), the Hot Wheels car averages 0.00678 N (2.53× higher than the golf ball), and the 3 × 4 in speaker face averages 0.03340 N (12.46× the golf ball, 4.93× the Hot Wheels car). Because total drag scales as Fd = ½ ρ V² Cd A, raw force combines both aerodynamic efficiency (Cd) and frontal area (A)—so a lower-Cd silhouette can still generate more total drag than a smaller sphere if its exposed area or floor interference is larger.\n\nNotice also the spread behavior: absolute standard deviation rises with force (0.00013 → 0.00019 → 0.00051 N), consistent with larger unsteady wake fluctuations behind blunter bodies, while relative spread (CV) falls sharply (4.87% → 2.84% → 1.54%) because fixed low-end measurement noise makes up a larger share of the tiny golf ball signal.\n\n2. Solid Blockage Effects (Especially the Speaker)\nStandard low-speed wind tunnel practice aims to keep solid blockage (A_object / A_test) below 5–10% so tunnel walls do not squeeze the streamlines around the model. Inside a 4.8 × 4.8 in duct (23.04 in²), the speaker's 3 × 4 in face presents 12.0 in² to the flow—52.1% blockage. That leaves only 11.04 in² of bypass gap around the box (just 0.40 in per side on the 4 in dimension and 0.90 in per side on the 3 in dimension if centered). By continuity, if volumetric flow stayed constant, air squeezing past the speaker would accelerate from 2.50 m/s to ~5.22 m/s (a 2.09× jump). In practice, a small 120 mm axial fan also loses flow rate as backpressure climbs, so both the local velocity profile and upstream pressure field are heavily distorted. As a result, the speaker's 0.0334 N reading reflects a choked, wall-constrained duct flow rather than an open-air drag value. For reference, assuming a standard 1.68 in diameter USGA golf ball gives ~2.22 in² frontal area (~9.6% blockage)—already at the upper edge of typical 10% guidelines.\n\n3. Sensor Range, Resolution, Placement & Other Error Sources\n• Load cell capacity vs. measured force (major error source): A 10 kg strain-gauge load cell has a full-scale range of 98.07 N. Every drag measurement here sits far below 0.04% of full scale—golf ball 0.0027% FS (~0.27 gf), Hot Wheels 0.0069% FS (~0.69 gf), and speaker 0.034% FS (~3.41 gf). Even though the HX711 provides 24-bit resolution, consumer 10 kg kitchen-scale strain gauges are typically prone to thermal drift, creep, hysteresis, and low-end noise far exceeding fractions of a gram-force. Swapping to a much lower-capacity load cell (e.g., 50–100 g) would dramatically improve accuracy and signal-to-noise ratio.\n• Under-deck sensor isolation: Mounting the load cell directly underneath the wind tunnel intentionally shields it from direct wind pressure and stray drafts so it cannot be pushed back by anything other than the drag force felt by the object. Even with that isolation, linkage friction, tare calibration factor accuracy, and thermal zero-offset drift remain important variables.\n• Display resolution & sample window: Readings are logged to 0.0001 N (~0.01 gf), so the golf ball's total range (0.0003 N) spans only 3 increments. Five samples at 10 Hz correspond to just 0.5 s if contiguous (exact trial duration pending), which is short relative to low-frequency wake shedding and room-draft fluctuations.\n• Proximity to fan & floor boundary layer: As seen in the test-section photos, objects sit on the wooden tunnel floor close to the aft 120 mm fan intake, immersing low profiles like the Hot Wheels car in the floor boundary layer and potentially introducing fan suction non-uniformity.\n• Build seams & vibration: Hand-built plywood joints, straw-inlet imperfections, taped cardboard contraction seams, and structural fan vibration can all couple into the strain gauge and bias readings.",
       callouts: [
         {
           title: "Speaker Solid Blockage",
@@ -339,51 +341,51 @@ export const windTunnelProject: Project = {
             "12.0 in² out of 23.04 in² test section. Leaves only 0.40 in / 0.90 in wall clearance if centered; ideal bypass speed jumps ~2.09×.",
         },
         {
+          title: "Load Cell Utilization",
+          badge: "0.0027–0.034% FS",
+          description:
+            "All three readings sit well below 0.04% of the 10 kg (98.07 N) load cell range—making creep, drift, and noise dominant at low drag.",
+        },
+        {
           title: "Dynamic Pressure (2.50 m/s)",
           badge: "3.83 Pa",
           description:
-            "At ρ = 1.225 kg/m³ and V = 2.50 m/s, q = ½ρV² is only 3.83 Pa—making low-force sensing highly sensitive to drift and noise.",
-        },
-        {
-          title: "Noise Floor vs. Signal",
-          badge: "CV: 4.87% → 1.54%",
-          description:
-            "Golf ball spread (0.0003 N) is only 3 display increments (0.0001 N step), whereas absolute SD is highest on the bluff speaker.",
+            "At ρ = 1.225 kg/m³ and V = 2.50 m/s, q = ½ρV² is only 3.83 Pa, producing gram-force-scale loads across small test models.",
         },
       ],
       table: {
-        headers: ["Test Object", "Frontal Area", "Blockage (%)", "Clearance Notes", "Free-Stream Validity"],
+        headers: ["Test Object", "Frontal Area", "Blockage (%)", "% of 10 kg FS", "Free-Stream Validity"],
         rows: [
           [
             "Golf Ball (1.68 in Ø assumed)",
             "~2.22 in²",
             "~9.6%",
-            "Resting on floor; ~1.56 in side gap (centered)",
-            "Borderline (near 10% limit)",
+            "0.0027% FS (~0.27 gf)",
+            "Borderline blockage; very low FS",
           ],
           [
             "Hot Wheels Car",
             "[TBD — unmeasured]",
             "[TBD]",
-            "Resting on floor inside boundary layer",
-            "Needs frontal area measurement",
+            "0.0069% FS (~0.69 gf)",
+            "Needs frontal area; very low FS",
           ],
           [
             "Speaker (3 × 4 in face)",
             "12.00 in²",
             "52.1%",
-            "0.40 in & 0.90 in wall gaps (centered)",
+            "0.0341% FS (~3.41 gf)",
             "Severely distorted by blockage",
           ],
         ],
         caption:
-          "Blockage calculated against the 4.8 × 4.8 in (23.04 in²) test section. Golf ball uses regulation 1.68 in diameter as an explicit reference assumption; Hot Wheels frontal area is not yet measured.",
+          "Blockage calculated against the 4.8 × 4.8 in (23.04 in²) test section; full-scale % calculated against the 10 kg (98.07 N) ShangHJ load cell rating.",
       },
     },
   ],
   seo: {
     title: "Subsonic Open-Return Benchtop Wind Tunnel — Thomas Joseph Portfolio",
     description:
-      "Wooden benchtop wind tunnel designed and built by Thomas Joseph (12×12 in inlet, 4.8×4.8 in test section, 6.25:1 contraction, 120 mm AC axial fan) with under-deck Arduino pressure-transducer drag testing on a golf ball, Hot Wheels car, and 3×4×1 in speaker.",
+      "Wooden benchtop wind tunnel designed and built by Thomas Joseph (12×12 in inlet, 4.8×4.8 in test section, 6.25:1 contraction, 120 mm AC axial fan) with under-deck 10 kg load cell + HX711 Arduino drag testing on a golf ball, Hot Wheels car, and 3×4×1 in speaker.",
   },
 };
