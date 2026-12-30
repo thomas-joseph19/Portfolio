@@ -2,6 +2,8 @@ import React from "react";
 import { ProjectSection } from "@/content/projects/_schema";
 import { MediaPlaceholder } from "@/components/media/MediaPlaceholder";
 import { CodeViewer } from "@/components/project/CodeViewer";
+import { DragBarChart } from "@/components/project/DragBarChart";
+import { TestObjectResults } from "@/components/project/TestObjectResults";
 
 interface ProjectSectionRendererProps {
   sections: ProjectSection[];
@@ -91,6 +93,18 @@ export const ProjectSectionRenderer: React.FC<ProjectSectionRendererProps> = ({ 
                 </div>
               )}
             </div>
+          )}
+
+          {/* Optional Bar Chart */}
+          {section.barChart && (
+            <div className="w-full">
+              <DragBarChart chart={section.barChart} />
+            </div>
+          )}
+
+          {/* Optional Per-Object Results with Side-by-Side Media */}
+          {section.resultCards && section.resultCards.length > 0 && (
+            <TestObjectResults cards={section.resultCards} />
           )}
 
           {/* Optional Code Snippet Block */}

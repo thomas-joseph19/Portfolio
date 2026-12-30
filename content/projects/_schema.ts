@@ -36,6 +36,37 @@ export interface ProjectCallout {
   badge?: string;
 }
 
+export interface BarChartDatum {
+  label: string;
+  value: number;
+  error?: number;          // e.g. ±1 sample standard deviation
+  subtitle?: string;
+  highlight?: boolean;     // e.g. flag high-blockage object
+}
+
+export interface ProjectBarChart {
+  title: string;
+  yAxisLabel: string;
+  unit: string;
+  maxValue?: number;
+  decimals?: number;
+  errorLabel?: string;
+  data: BarChartDatum[];
+  caption?: string;
+}
+
+export interface ProjectResultCard {
+  id: string;
+  title: string;
+  subtitle?: string;
+  badge?: string;
+  badgeVariant?: "default" | "warning";
+  media: MediaItem;
+  readings: string[];
+  stats: { label: string; value: string }[];
+  note?: string;
+}
+
 export interface ProjectSection {
   id: string;                // stable id for anchor links / reordering
   heading: string;
@@ -43,6 +74,8 @@ export interface ProjectSection {
   media?: MediaItem[];
   codeSnippet?: CodeSnippet;
   table?: ProjectTable;
+  barChart?: ProjectBarChart;
+  resultCards?: ProjectResultCard[];
   callouts?: ProjectCallout[];
 }
 
