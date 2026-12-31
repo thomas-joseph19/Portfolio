@@ -3,6 +3,7 @@ import { ProjectSection } from "@/content/projects/_schema";
 import { MediaPlaceholder } from "@/components/media/MediaPlaceholder";
 import { CodeViewer } from "@/components/project/CodeViewer";
 import { DragBarChart } from "@/components/project/DragBarChart";
+import { RawReadingsChart } from "@/components/project/RawReadingsChart";
 import { TestObjectResults } from "@/components/project/TestObjectResults";
 
 interface ProjectSectionRendererProps {
@@ -99,6 +100,13 @@ export const ProjectSectionRenderer: React.FC<ProjectSectionRendererProps> = ({ 
           {section.barChart && (
             <div className="w-full">
               <DragBarChart chart={section.barChart} />
+            </div>
+          )}
+
+          {/* Optional Line Chart (Raw Readings) */}
+          {section.lineChart && (
+            <div className="w-full">
+              <RawReadingsChart chart={section.lineChart} />
             </div>
           )}
 

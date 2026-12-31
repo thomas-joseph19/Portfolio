@@ -67,6 +67,24 @@ export interface ProjectResultCard {
   note?: string;
 }
 
+export interface LineChartSeries {
+  label: string;
+  values: number[];
+  color?: string;
+  yMin?: number;
+  yMax?: number;
+  unit: string;
+  decimals?: number;
+  subtitle?: string;
+}
+
+export interface ProjectLineChart {
+  title: string;
+  xLabels: string[];
+  series: LineChartSeries[];
+  caption?: string;
+}
+
 export interface ProjectSection {
   id: string;                // stable id for anchor links / reordering
   heading: string;
@@ -75,6 +93,7 @@ export interface ProjectSection {
   codeSnippet?: CodeSnippet;
   table?: ProjectTable;
   barChart?: ProjectBarChart;
+  lineChart?: ProjectLineChart;
   resultCards?: ProjectResultCard[];
   callouts?: ProjectCallout[];
 }

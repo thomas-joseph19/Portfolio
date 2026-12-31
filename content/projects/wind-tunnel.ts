@@ -258,6 +258,44 @@ export const windTunnelProject: Project = {
         caption:
           "Exact means plotted from the 5 raw readings per object. Speaker bar is highlighted to flag severe 52.1% solid blockage inside the 4.8 × 4.8 in test section.",
       },
+      lineChart: {
+        title: "Individual Logged Drag Readings Across R1–R5 (Zoomed per Object)",
+        xLabels: ["R1", "R2", "R3", "R4", "R5"],
+        series: [
+          {
+            label: "Golf Ball",
+            subtitle: "Mean: 0.00268 N | s: 0.00013 N",
+            values: [0.0025, 0.0028, 0.0026, 0.0027, 0.0028],
+            color: "#4472C4",
+            yMin: 0.0022,
+            yMax: 0.0030,
+            unit: "N",
+            decimals: 4,
+          },
+          {
+            label: "Hot Wheels Car",
+            subtitle: "Mean: 0.00678 N | s: 0.00019 N",
+            values: [0.0065, 0.0069, 0.0067, 0.0068, 0.0070],
+            color: "#70AD47",
+            yMin: 0.0062,
+            yMax: 0.0074,
+            unit: "N",
+            decimals: 4,
+          },
+          {
+            label: "Speaker (3×4 in face)",
+            subtitle: "Mean: 0.03340 N | s: 0.00051 N",
+            values: [0.0328, 0.0335, 0.0341, 0.0330, 0.0336],
+            color: "#ED7D31",
+            yMin: 0.0320,
+            yMax: 0.0348,
+            unit: "N",
+            decimals: 4,
+          },
+        ],
+        caption:
+          "Raw unsmoothed readings (n = 5 per object at 2.50 m/s, 10 Hz). Each panel uses its own zoomed Y-axis so reading-to-reading spread around the mean is visible; do not compare vertical positions across panels.",
+      },
       resultCards: [
         {
           id: "golf-ball",
