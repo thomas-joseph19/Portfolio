@@ -159,13 +159,12 @@ export const windTunnelProject: Project = {
       media: [
         {
           type: "image",
-          src: null,
-          alt: "ShangHJ 10 kg load cell and HX711 ADC mounted strategically underneath the wind tunnel test section",
+          src: "/projects/wind-tunnel/load-cell-10kg.jpg",
+          alt: "ShangHJ 10 kg straight-bar strain-gauge load cell with four-wire bridge leads",
           aspectRatio: "16/9",
           objectFit: "contain",
-          placeholderLabel: "AWAITING PHOTO: 10 KG LOAD CELL & HX711 (UNDER-DECK)",
           caption:
-            "Photo slot for the ShangHJ 10 kg load cell + HX711 module mounted underneath the wind tunnel—isolated from direct airflow so only the object's wind resistance pushes against it.",
+            "ShangHJ 10 kg straight-bar strain-gauge load cell (stamped 10kg) paired with an HX711 24-bit ADC and mounted strategically underneath the wind tunnel.",
         },
       ],
     },
@@ -304,11 +303,11 @@ export const windTunnelProject: Project = {
           badge: "LOWEST DRAG",
           media: {
             type: "image",
-            src: "/projects/wind-tunnel/object-golf-ball.png",
-            alt: "Neon-yellow golf ball resting inside the blue-lit 4.8×4.8 inch wind tunnel test section upstream of the 120 mm fan",
-            aspectRatio: "16/10",
+            src: "/projects/wind-tunnel/object-golf-ball.jpg",
+            alt: "Neon-yellow Callaway golf ball positioned inside the blue-lit 4.8×4.8 inch wind tunnel test section against the force-sensing mount",
+            aspectRatio: "16/9",
             objectFit: "contain",
-            caption: "Golf ball positioned on the test-section floor upstream of the 120 mm axial fan.",
+            caption: "Callaway golf ball inside the blue-lit test section positioned ahead of the wired sensor mount and 120 mm axial fan.",
           },
           readings: ["0.0025 N", "0.0028 N", "0.0026 N", "0.0027 N", "0.0028 N"],
           stats: [
@@ -326,11 +325,11 @@ export const windTunnelProject: Project = {
           badge: "2.53× GOLF BALL",
           media: {
             type: "image",
-            src: "/projects/wind-tunnel/object-hot-wheels.png",
-            alt: "Blue Hot Wheels die-cast car inside the blue-lit 4.8×4.8 inch wind tunnel test section upstream of the 120 mm fan",
+            src: "/projects/wind-tunnel/object-hot-wheels.jpg",
+            alt: "Blue Hot Wheels die-cast car positioned inside the blue-lit 4.8×4.8 inch wind tunnel test section against the force-sensing mount",
             aspectRatio: "16/9",
             objectFit: "contain",
-            caption: "Blue Hot Wheels car on the test-section floor upstream of the 120 mm axial fan.",
+            caption: "Blue Hot Wheels car inside the blue-lit test section positioned ahead of the wired sensor mount and 120 mm axial fan.",
           },
           readings: ["0.0065 N", "0.0069 N", "0.0067 N", "0.0068 N", "0.0070 N"],
           stats: [
@@ -349,11 +348,11 @@ export const windTunnelProject: Project = {
           badgeVariant: "warning",
           media: {
             type: "image",
-            src: "/projects/wind-tunnel/object-speaker.png",
-            alt: "Black 3×4×1 inch speaker with its 3×4 inch face into the flow inside the blue-lit wind tunnel test section",
-            aspectRatio: "16/10",
+            src: "/projects/wind-tunnel/object-speaker.jpg",
+            alt: "Black 3×4×1 inch speaker with its 3×4 inch face into the flow inside the blue-lit wind tunnel test section against the force-sensing mount",
+            aspectRatio: "16/9",
             objectFit: "contain",
-            caption: "3 × 4 × 1 in speaker oriented with its 3 × 4 in face perpendicular to the incoming flow.",
+            caption: "3 × 4 × 1 in speaker oriented with its 3 × 4 in face perpendicular to the incoming flow, backed by the wired sensor mount.",
           },
           readings: ["0.0328 N", "0.0335 N", "0.0341 N", "0.0330 N", "0.0336 N"],
           stats: [
