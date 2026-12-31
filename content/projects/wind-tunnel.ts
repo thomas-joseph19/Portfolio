@@ -7,7 +7,7 @@ export const windTunnelProject: Project = {
     "Hand-built wooden benchtop wind tunnel with a 12×12 in straw honeycomb inlet, 6.25:1 straight-walled contraction into a 4.8×4.8 in clear-windowed test section, variable-speed 120 mm AC axial fan, and under-deck 10 kg load cell + HX711 Arduino drag testing across a golf ball, Hot Wheels car, and 3×4×1 in speaker.",
   fullOverview:
     "Designed and built to turn aerodynamic intuition into direct experimental measurements, this open-return benchtop subsonic wind tunnel compares how real everyday shapes behave in steady low-speed airflow at 2.50 m/s. A 12 × 12 in drinking-straw honeycomb inlet conditions incoming room air before a 6.25:1 converging contraction accelerates it into a raised 4.8 × 4.8 in plywood test section with a clear viewing window, driven by a downstream, variable-speed 120 mm AC axial fan. A 10 kg strain-gauge load cell paired with an HX711 24-bit ADC is specifically and strategically positioned underneath the wind tunnel—out of the airstream—so it cannot be pushed back by any force other than the wind resistance felt by the test object. Logged at 10 Hz through an Arduino, the readings compare measured drag across three objects of widely different shape and blockage: a golf ball, a 1:64 scale Hot Wheels car, and a 3 × 4 × 1 in speaker.",
-  status: "testing",
+  status: "completed",
   role: "Solo Designer & Builder",
   timeline: "December 2026",
   categories: ["Aerospace Engineering", "Aerodynamics", "Prototyping"],
